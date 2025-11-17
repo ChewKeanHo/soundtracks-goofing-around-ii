@@ -8,11 +8,11 @@ version of goofing around.
 ```
 #electronicmusic #soundtrack #edm #trance #dance #femalevocal
 
-  File: Audios/Goofing-Around-II.mp3
+  File: Audios/02_Goofing-Around-II.mp3
   Size: 16562176        Blocks: 32352      IO Block: 4096   regular file
-Access: 2025-11-04 12:44:26.894329980 +0800
+Access: 2025-11-17 14:01:03.039097468 +0800
 Modify: 2025-11-04 12:44:49.414428570 +0800
-Change: 2025-11-04 12:44:49.414428570 +0800
+Change: 2025-11-17 14:01:12.823140374 +0800
  Birth: 2025-08-25 10:32:07.342913687 +0800
 
 On Published Date: 2025-08-25
@@ -32,6 +32,7 @@ On YouTube since : 2025-09-27
 * [Agreed OBS Waveform License](.internals/terms-of-services/OBS_Waveform_LICENSE.txt)
 * [Agreed UDIO Terms of Service](.internals/terms-of-services/Udio-Terms-of-Service.pdf)
 * [Agreed UDIO Privacy Policy](.internals/privacy-policy/Udio-Privacy-Policy.pdf)
+* [20251030 UDIO Severances](https://github.com/ChewKeanHo/press-20251030-severances-from-udio)
 
 
 
@@ -52,11 +53,14 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : Goofing Around II
-Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-goofing-around-ii
-License: (Holloway) Chew, Kean Ho's Proprietary License
-Procure: Coming Soon
+Title: Goofing Around II
+Creators: (Holloway) Chew, Kean Ho + UDIO
+Contact: hello@hollowaykeanho.com
+SKU: chewkeanho-soundtracks-goofing-around-ii
+License: (Holloway) Chew, Kean Ho's Proprietary License (https://doi.org/10.5281/zenodo.13767361)
+Made On: 2025-10-29 (before 2025-10-30 terms of service changes)
+Made From: https://www.udio.com/
+Procure: https://github.com/ChewKeanHo/soundtracks-goofing-around-ii
 --------------------------------------------------------------------------------
 ```
 
